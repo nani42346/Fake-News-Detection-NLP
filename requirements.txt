@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+wordcloud
+nltk
+scikit-learn==1.8.0
+xgboost
+joblib
+jupyter
